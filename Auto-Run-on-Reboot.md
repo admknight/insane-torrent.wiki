@@ -13,17 +13,17 @@ Move the binary to `/usr/local/bin/insane-torrent`
 
     `/usr/lib/systemd/system/insane-torrent.service`
 
-    `[Unit]
+    <pre>`[Unit]
     Description=insane-torrent
 
     [Service]
     WorkingDirectory=/root/
     ExecStart=/usr/local/bin/insane-torrent --port 8080 --config-path /root/insane-torrent.json --title "Insane - Torrent" --log --auth "user:password"
     Restart=always
-    RestartSec=3`
+    RestartSec=3
 
     [Install]
-    WantedBy=multi-user.target
+    WantedBy=multi-user.target`<pre>
 
 * Enable the service
 
