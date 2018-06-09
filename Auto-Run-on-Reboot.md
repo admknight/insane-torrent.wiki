@@ -13,7 +13,7 @@ Move the binary to `/usr/local/bin/insane-torrent`
 
     `/usr/lib/systemd/system/insane-torrent.service`
 
-    <pre>`[Unit]
+    <pre>[Unit]
     Description=insane-torrent
 
     [Service]
@@ -23,8 +23,7 @@ Move the binary to `/usr/local/bin/insane-torrent`
     RestartSec=3
 
     [Install]
-    WantedBy=multi-user.target`<pre>
-
+    WantedBy=multi-user.target<pre>
 * Enable the service
 
     `systemctl enable insane-torrent`
