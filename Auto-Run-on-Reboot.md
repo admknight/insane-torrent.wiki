@@ -1,4 +1,4 @@
-###### Installation
+#### Installation
 
 First, download the binary for your operating system. Next, register a new service to run `insane-torrent` on boot
 
