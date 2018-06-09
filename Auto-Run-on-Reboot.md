@@ -24,7 +24,7 @@ Move the binary to `/usr/local/bin/insane-torrent`
     RestartSec=3
 
     [Install]
-    WantedBy=multi-user.target<pre>
+    WantedBy=multi-user.target</pre>
 * Enable the service
 
     `systemctl enable insane-torrent`
