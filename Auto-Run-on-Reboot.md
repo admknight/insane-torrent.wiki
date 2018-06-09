@@ -37,7 +37,7 @@ Move the binary to `/usr/local/bin/insane-torrent`
 
     `systemctl status insane-torrent`
 
-## CentOS
+### CentOS
 
 * Run on Reboot
 
