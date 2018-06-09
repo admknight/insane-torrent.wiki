@@ -2,11 +2,11 @@
 
 First, download the binary for your operating system. Next, register a new service to run `insane-torrent` on boot
 
-## Ubuntu
+### Ubuntu
 
 Move the binary to `/usr/local/bin/insane-torrent`
 
-#### systemd
+** systemd**
 
 1. Create a new service file:
 
