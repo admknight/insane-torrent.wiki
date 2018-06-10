@@ -1,1 +1,1 @@
-# Insane torrent on Heroku is supported
+# Insane - Torrent on Heroku is supported
